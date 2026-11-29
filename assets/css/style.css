@@ -1,0 +1,42 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f3e9;color:#333;line-height:1.6}
+header{background:linear-gradient(135deg,#183d2b,#386641);color:white;text-align:center;padding:35px 20px}
+header h1{font-size:30px;margin-bottom:8px}
+header p{color:#e5e9dc;font-size:15px}
+nav{background:#6b4226;padding:12px 20px;position:sticky;top:0;z-index:100}
+nav ul{display:flex;justify-content:center;list-style:none;gap:35px}
+nav ul li a{color:white;text-decoration:none;font-weight:bold;transition:.3s}
+nav ul li a:hover{color:#d8e7b5}
+main{max-width:1100px;margin:30px auto;padding:0 20px}
+section{background:white;padding:25px;margin-bottom:25px;border-radius:12px;box-shadow:0 3px 10px rgba(0,0,0,.08);scroll-margin-top:75px}
+section h2{color:#285438;margin-bottom:18px;border-left:5px solid #8b5e34;padding-left:12px}
+.ringkasan{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:25px}
+.card{background:#e8f0e5;border-left:5px solid #386641;padding:22px;border-radius:10px;text-align:center}
+.card h3{color:#285438;margin-bottom:10px}
+.card p{color:#6b4226;font-size:20px;font-weight:bold}
+form{display:flex;flex-direction:column;gap:10px}
+form label{font-weight:bold;color:#444;margin-top:5px}
+form input,form textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:7px;font-size:14px;font-family:Arial,sans-serif}
+form input:focus,form textarea:focus{outline:none;border-color:#386641;box-shadow:0 0 5px rgba(56,102,65,.3)}
+form textarea{min-height:90px;resize:vertical}
+form button{background:#386641;color:white;padding:13px;border:0;border-radius:7px;font-size:15px;font-weight:bold;cursor:pointer;margin-top:10px;transition:.3s}
+form button:hover{background:#254b30}
+#batalEdit{background:#8b5e34}
+#batalEdit:hover{background:#6b4226}
+#pesanSukses{display:none;color:#285438;background:#e8f0e5;padding:12px;border-radius:7px;margin-bottom:15px;font-weight:bold}
+#pencarian{width:100%;padding:12px;margin:10px 0 15px;border:1px solid #ccc;border-radius:7px;font-size:14px}
+#pencarian:focus{outline:none;border-color:#386641}
+.judul-tabel{margin-top:30px}
+.table-container{width:100%;overflow-x:auto;margin-top:15px}
+table{width:100%;border-collapse:collapse;min-width:600px}
+table th{background:#386641;color:white;padding:13px;text-align:center}
+table td{padding:12px;border-bottom:1px solid #ddd;text-align:center}
+table tbody tr:nth-child(even){background:#f0f4ed}
+table tbody tr:hover{background:#e3ebdf}
+.grafik-container{background:#f8faf6;padding:20px;border-radius:10px;margin-top:20px;border:1px solid #e0e5dc}
+.grafik-container h3{color:#386641;margin-bottom:15px}
+.grafik-container canvas{max-width:100%}
+footer{background:#183d2b;color:white;text-align:center;padding:20px;margin-top:30px}
+@media(max-width:768px){header h1{font-size:23px}nav ul{gap:12px;flex-wrap:wrap}nav ul li a{font-size:13px}main{padding:0 12px}section{padding:18px}.ringkasan{grid-template-columns:1fr}}
+@media(max-width:480px){header{padding:25px 12px}header h1{font-size:20px}nav ul{gap:10px}nav ul li a{font-size:12px}section h2{font-size:19px}}
